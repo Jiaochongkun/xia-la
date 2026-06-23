@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <!-- 手机自适应核心标签 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>怒江老窝侠辣｜怒族傈僳族千年肉酒珍馐</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+        }
+        body {
+            /* 降低深色蒙版透明度，背景图清晰露出 */
+            background: linear-gradient(rgba(88, 32, 18, 0.65), rgba(56, 20, 12, 0.70)), url("bg-nujiang-valley.jpg");
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            background-blend-mode: soft-light;
+            color: #fff8ee;
+            line-height: 1.75;
+            padding-bottom: 40px;
+        }
+        .container {
+            width: 94%;
+            margin: 0 auto;
+        }
+        /* 顶部横幅大图 */
+        .banner {
+            width: 100%;
+            height: 42vh;
+            border-radius: 0 0 20px 20px;
+            overflow: hidden;
+            position: relative;
+            margin-bottom: 24px;
+        }
+        .banner-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .banner-text {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 20px 16px;
+            background: linear-gradient(transparent, #000000cc);
+        }
+        .banner-text h1 {
+            font-size: 26px;
+            color: #ffddaa;
+            letter-spacing: 2px;
+        }
+        .banner-text p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        /* 卡片通用样式，调浅底色，不遮挡背景 */
+        .card {
+            background: rgba(0, 0, 0, 0.22);
+            backdrop-filter: blur(6px);
+            border: 1px solid rgba(255, 220, 160, 0.35);
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .card-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 20px;
+            color: #ffd088;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid rgba(255,210,130,0.2);
+        }
+        .card p {
+            font-size: 15px;
+            color: #fff8ee;
+            margin-bottom: 12px;
+        }
+        .card-img-box {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            margin: 14px 0;
+        }
+        .card-img {
+            width: 100%;
+            display: block;
+        }
+        /* 步骤列表 */
+        .step-list {
+            list-style: none;
+        }
+        .step-list li {
+            padding: 10px 12px;
+            margin: 8px 0;
+            background: rgba(255, 190, 110, 0.1);
+            border-left: 4px solid #ffb060;
+            border-radius: 0 8px 8px 0;
+        }
+        /* 特色标签 */
+        .tag-wrap {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 12px 0;
+        }
+        .tag {
+            padding: 6px 12px;
+            background: #c45c2c;
+            border-radius: 30px;
+            font-size: 13px;
+        }
+        /* 底部文旅标语 */
+        .footer-tip {
+            text-align: center;
+            margin-top: 30px;
+            padding: 16px;
+            color: #ffddaa;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部横幅 -->
+    <div class="banner">
+        <!-- 替换为侠辣实拍图/怒江老窝村寨风景图 -->
+        <img class="banner-img" src="xia-la-banner.jpg" alt="怒江老窝侠辣美食">
+        <div class="banner-text">
+            <h1>怒江老窝 · 侠辣</h1>
+            <p>怒族·傈僳族千年肉酒滋补珍馐</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- 板块1：美食简介 -->
+        <div class="card">
+            <div class="card-title">🍶 侠辣是什么</div>
+            <p>侠辣，又名肉酒、峡辣，是怒江大峡谷怒族、傈僳族独有的传统高级滋补美食，入选怒江州十大特色美食，如今已是怒江老窝、老姆登等村寨标志性文旅体验佳肴。</p>
+            <p>在怒族语言中，<strong>侠=肉，辣=烧酒</strong>，直译便是“酒炖肉、酒炒肉”，以本地烧酒与鲜肉交融烹制，酒香浸润肉香，风味独一无二。</p>
+            <div class="tag-wrap">
+                <span class="tag">怒族非遗美食</span>
+                <span class="tag">傈僳待客名菜</span>
+                <span class="tag">药膳滋补</span>
+                <span class="tag">怒江必吃</span>
+            </div>
+            <div class="card-img-box">
+                <!-- 侠辣成品实拍图 -->
+                <img class="card-img" src="xia-la-food.jpg" alt="侠辣成品实拍">
+            </div>
+        </div>
+
+        <!-- 板块2：地道制作工艺 -->
+        <div class="card">
+            <div class="card-title">🔥 古法烹制工序</div>
+            <p>地道侠辣首选土鸡，山野野鸡风味更佳，搭配怒江独有漆油/酥油，步骤简单却极具民族特色：</p>
+            <ul class="step-list">
+                <li>1. 鸡肉斩成小块，热锅下入漆油或酥油熬热</li>
+                <li>2. 肉块下锅煎炒至金黄酥脆，锁住肉汁鲜味</li>
+                <li>3. 调小火，倒入本地自酿烧酒，盖锅盖焖煮5-6分钟</li>
+                <li>4. 连酒带肉一同盛出，酒香完全渗入肉质即可食用</li>
+            </ul>
+            <p>烧酒投放量根据用餐人数灵活调整，焖煮后酒味柔和不冲，甜辣适口，老少皆宜。</p>
+            <div class="card-img-box">
+                <!-- 村寨烹饪侠辣场景图 -->
+                <img class="card-img" src="cook-xiala.jpg" alt="原住民烹制侠辣">
+            </div>
+        </div>
+
+        <!-- 板块3：食补养生价值 -->
+        <div class="card">
+            <div class="card-title">🌿 天然药膳滋补</div>
+            <p>千百年来，怒江当地群众将侠辣视作食疗良方，搭配同系列蛋酒「巩辣」调理身体：</p>
+            <p>✅ 舒筋健骨，缓解老人风湿麻木、关节酸痛</p>
+            <p>✅ 滋养气血，改善妇女阴虚体虚等不适</p>
+            <p>✅ 酒肉同补，温补驱寒，适配峡谷高寒湿冷气候</p>
+            <p>酒香与肉鲜融合，既是待客硬菜，也是天然祛病滋补美食。</p>
+        </div>
+
+        <!-- 板块4：民族待客最高礼仪 -->
+        <div class="card">
+            <div class="card-title">🤝 傈僳·怒族待客礼俗</div>
+            <p>在怒江老窝村寨，侠辣是宴请贵客的必备佳肴。</p>
+            <p>若主人特意烹制侠辣、巩辣招待你，代表将你视作至亲贵宾，席间还会共饮同心酒，这是傈僳族、怒族规格最高的待客礼节，承载着峡谷人民淳朴热忱的心意。</p>
+            <div class="card-img-box">
+                <!-- 怒江村寨同心酒民俗图 -->
+                <img class="card-img" src="tongxin-wine.jpg" alt="同心酒民俗场景">
+            </div>
+        </div>
+
+        <!-- 板块5：文旅打卡推荐 -->
+        <div class="card">
+            <div class="card-title">📍 怒江老窝文旅体验</div>
+            <p>如今侠辣不再只是农家私房菜，已成为怒江老窝、老姆登等旅游村寨常态化文旅体验项目。</p>
+            <p>来到怒江大峡谷，走进老窝村寨，亲手体验漆油炒肉、烧酒焖制侠辣的完整流程，沉浸式感受怒族、傈僳族饮食民俗，一口尝尽峡谷烟火与千年民族风味。</p>
+        </div>
+
+        <!-- 底部标语 -->
+        <div class="footer-tip">
+            赴怒江老窝，品一锅侠辣<br>
+            邂逅峡谷深处的民族烟火
+        </div>
+    </div>
+</body>
+</html>
